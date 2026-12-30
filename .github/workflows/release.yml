@@ -1,17 +1,26 @@
 name: Release Ath9k Connectivity
 
-# Manual runs build an ad hoc preview. Only a pushed version tag can publish.
+# A manual run without a tag builds a preview only.
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+']
   workflow_dispatch:
+    inputs:
+      publish_tag:
+        description: 'Tag existente para publicar (ex. v1.0.0). Deixe em branco para apenas testar.'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
 
 concurrency:
-  group: ath9k-connectivity-${{ github.event_name }}-${{ github.ref }}
+  group: ath9k-connectivity-${{ inputs.publish_tag || github.ref_name }}
   cancel-in-progress: false
+
+env:
+  RELEASE_TAG: ${{ github.event_name == 'push' && github.ref_name || inputs.publish_tag || '' }}
 
 defaults:
   run:
@@ -27,18 +36,27 @@ jobs:
       bundle: ${{ steps.config.outputs.bundle }}
       commit: ${{ steps.config.outputs.commit }}
     env:
-      ATH9K_SIGN_IDENTITY: ${{ github.event_name == 'push' && vars.ATH9K_SIGN_IDENTITY || '' }}
-      ATH9K_SPARKLE_PUBLIC_KEY: ${{ github.event_name == 'push' && vars.SPARKLE_PUBLIC_ED_KEY || '' }}
+      ATH9K_SIGN_IDENTITY: ${{ (github.event_name == 'push' || inputs.publish_tag != '') && vars.ATH9K_SIGN_IDENTITY || '' }}
+      ATH9K_SPARKLE_PUBLIC_KEY: ${{ (github.event_name == 'push' || inputs.publish_tag != '') && vars.SPARKLE_PUBLIC_ED_KEY || '' }}
       OUTPUT: ${{ github.workspace }}/release-output
     steps:
+      - name: Conferir o formato da tag informada
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_tag != ''
+        run: |
+          if [[ ! "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo '::error::Informe uma tag existente no formato v1.0.0 ou deixe o campo em branco para testar.'
+            exit 1
+          fi
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_tag != '' && format('refs/tags/{0}', inputs.publish_tag) || '' }}
           persist-credentials: false
 
       - name: Conferir projeto, versão, tag e opções de assinatura
         id: config
         env:
-          HAS_SPARKLE_SECRET: ${{ github.event_name == 'push' && secrets.SPARKLE_PRIVATE_ED_KEY != '' }}
+          HAS_SPARKLE_SECRET: ${{ (github.event_name == 'push' || inputs.publish_tag != '') && secrets.SPARKLE_PRIVATE_ED_KEY != '' }}
           APPLE_READY: ${{ vars.APPLE_TEAM_ID != '' && secrets.APPLE_CERTIFICATE_BASE64 != '' && secrets.APPLE_CERTIFICATE_PASSWORD != '' && secrets.APPLE_ID != '' && secrets.APPLE_NOTARY_PASSWORD != '' }}
         run: |
           set -euo pipefail
@@ -67,8 +85,8 @@ jobs:
           build = setting("CURRENT_PROJECT_VERSION", r"[1-9][0-9]*")
           if env["GITHUB_EVENT_NAME"] == "push" and env["GITHUB_REF"] != "refs/tags/v"+version:
               raise SystemExit("A tag do app deve ser v"+version)
-          if not Path("RELEASE_NOTES_"+version+".md").is_file():
-              raise SystemExit("Faltam as notas da versão "+version)
+          if env["RELEASE_TAG"] and env["RELEASE_TAG"] != "v"+version:
+              raise SystemExit("A tag do app deve ser v"+version)
           key = env.get("ATH9K_SPARKLE_PUBLIC_KEY", "")
           if bool(key) != (env["HAS_SPARKLE_SECRET"] == "true"):
               raise SystemExit("Configure SPARKLE_PUBLIC_ED_KEY e SPARKLE_PRIVATE_ED_KEY em conjunto.")
@@ -198,7 +216,7 @@ jobs:
         run: |
           set -euo pipefail
           : "${SPARKLE_PRIVATE_ED_KEY:?Falta a chave privada do Sparkle.}"
-          download="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$GITHUB_REF_NAME/"
+          download="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/"
           feed="$OUTPUT/appcast.xml"
           printf '%s\n' "$SPARKLE_PRIVATE_ED_KEY" | "$TOOLS/generate_appcast" --ed-key-file - \
             --download-url-prefix "$download" -o "$feed" "$OUTPUT"
@@ -236,10 +254,9 @@ jobs:
           guard key.isValidSignature(sig, for: archive) else { exit(1) }
           SWIFT
 
-      - name: Preparar notas e somas SHA-256
+      - name: Conferir a integridade do pacote
         run: |
           set -euo pipefail
-          cp "$PROJECT/RELEASE_NOTES_$VERSION.md" "$OUTPUT/release-notes.md"
           cd "$OUTPUT"
           assets=("$ASSET")
           if [[ -n "$ATH9K_UPDATE_FEED_URL" ]]; then
@@ -248,20 +265,6 @@ jobs:
           fi
           shasum -a 256 "${assets[@]}" > SHA256SUMS.txt
           shasum -a 256 -c SHA256SUMS.txt
-          {
-            printf '\n## Distribuição deste pacote\n\n'
-            if [[ -n "$ATH9K_SIGN_IDENTITY" ]]; then
-              echo '- Assinatura Developer ID com notarização da Apple.'
-            else
-              echo '- Assinatura ad hoc, sem notarização da Apple.'
-            fi
-            if [[ -f appcast.xml ]]; then
-              echo '- Atualizações pelo Sparkle com feed assinado.'
-            else
-              echo '- Atualização manual pelo GitHub Releases.'
-            fi
-          } >> release-notes.md
-          cat release-notes.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Guardar pacote para conferência
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -275,7 +278,7 @@ jobs:
   publish:
     name: Publicar no GitHub Releases
     needs: build
-    if: github.event_name == 'push' && github.ref_type == 'tag' && github.event.deleted == false
+    if: (github.event_name == 'push' && github.ref_type == 'tag' && github.event.deleted == false) || (github.event_name == 'workflow_dispatch' && inputs.publish_tag != '')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -291,24 +294,24 @@ jobs:
         working-directory: release-output
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: "1"
           BUILT_COMMIT: ${{ needs.build.outputs.commit }}
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          version=${GITHUB_REF_NAME#v}
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version=${RELEASE_TAG#v}
           asset="Ath9kConnectivity-$version-macOS-x86_64.zip"
           test -s "$asset"
-          test -s release-notes.md
           sha256sum --strict -c SHA256SUMS.txt
-          assets=("$asset" SHA256SUMS.txt)
+          assets=("$asset")
           if [[ -f appcast.xml ]]; then
             assets+=(appcast.xml)
           fi
-          current=$(gh api "repos/$GH_REPO/commits/$GITHUB_REF_NAME" --jq '.sha')
+          current=$(gh api "repos/$GH_REPO/commits/$RELEASE_TAG" --jq '.sha')
           if [[ "$current" != "$BUILT_COMMIT" ]]; then
             echo '::error::A tag mudou após o checkout. O pacote foi preservado sem publicação.'
             exit 1
           fi
-          gh release create "$GITHUB_REF_NAME" "${assets[@]}" --repo "$GH_REPO" \
-            --verify-tag --title "Ath9k Connectivity $version" --notes-file release-notes.md --latest
+          gh release create "$RELEASE_TAG" "${assets[@]}" --repo "$GH_REPO" \
+            --verify-tag --title "Ath9k Connectivity $version" --latest
