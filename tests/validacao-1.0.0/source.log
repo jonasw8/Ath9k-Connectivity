@@ -1,0 +1,3 @@
+Xcode target: 1.0.0 (38), Release scheme, x86_64, bundle ID and Sparkle 2.9.2 pin OK
+App sources, UI, translations, profiles, supplicant and four driver headers unchanged from 0.1.36
+Shell syntax, OpenSSL SHA-256, redistribution notice extraction, incorrect build and divergent header tests OK

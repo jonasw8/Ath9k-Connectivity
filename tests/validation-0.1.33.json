@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-23",
+  "environment": "Linux x86_64, simulated PCI, MMIO, DMA, IOKit and access points",
+  "kext": "0.1.17",
+  "app": "0.1.33",
+  "shared_headers_identical": [
+    "Ath9kAdvancedABI.h",
+    "Ath9kChannels.h",
+    "Ath9kControlABI.h",
+    "Ath9kHTCapabilities.h"
+  ],
+  "macOS_SDK": false,
+  "physical_hardware": false,
+  "checks": {
+    "app_portable_tests": "passed",
+    "host_supplicant_build": "passed, host OpenSSL",
+    "parsed_app_profiles": 16,
+    "parsed_prelogin_profiles": [
+      "WPA2",
+      "SAE",
+      "PEAP",
+      "TTLS",
+      "TLS"
+    ],
+    "private_config_pipe_and_handoff": "passed with a host worker",
+    "install_reconfigure_rollback_remove": "passed with mocked macOS commands",
+    "prelogin_syntax": "C declarations with local shims only",
+    "authenticator_passed": 38,
+    "expected_baseline_failures": 2
+  },
+  "authentication_tests": [
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "wrong-password",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "baseline",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "reproduced Confirm failure"
+    },
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "wrong-password",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "baseline",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "reproduced Confirm failure"
+    },
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "drop-commit",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-confirm",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-ack-confirm",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-response",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-ready",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "stale-generation",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-assoc",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "pmksa-cache",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "cache-reject",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "four-way",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-hit",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-miss",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "bgscan-pacing",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-commit",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "drop-confirm",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-ack-confirm",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-response",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-ready",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "stale-generation",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "drop-assoc",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "pmksa-cache",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "cache-reject",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "four-way",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-hit",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-miss",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "bgscan-pacing",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "complete upstream modules",
+      "result": "passed"
+    }
+  ],
+  "pending": [
+    "Xcode build, signing and loading on macOS Intel",
+    "real WPA2, WPA3 and EAP sessions, DHCP and throughput",
+    "Swift, UI, System.keychain, launchd pre-login and session handoff on macOS"
+  ]
+}

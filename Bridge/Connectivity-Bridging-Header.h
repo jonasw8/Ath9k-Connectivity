@@ -1,0 +1,5 @@
+#import "Ath9kService.h"
+#include "../Tools/Ath9kControlClient.h"
+#include "../Tools/Ath9kAuthDiagnostics.h"
+#include "../Shared/Ath9kSupplicantPolicy.h"
+#include "../Shared/Ath9kChannels.h"

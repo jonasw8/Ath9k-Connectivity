@@ -1,0 +1,6 @@
+{
+  "version": "0.1.4",
+  "result": "passed",
+  "output": "Userspace C transport: inband ABI, malformed/failed reply zeroing, BSSID validation, PBKDF2 parameters and raw PSK bounds passed\n",
+  "native_app_build": "pending: Xcode/macOS"
+}

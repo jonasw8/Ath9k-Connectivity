@@ -1,0 +1,115 @@
+{
+  "version": "0.1.4",
+  "source_files": {
+    "Tools/ath9kctl.m": {
+      "sha256": "dacbe297bbba8e75d8b71d7216b43ede3e6a177baa71ae964486a07e5481f23b",
+      "bytes": 7846
+    },
+    "Tools/Ath9kControlClient.h": {
+      "sha256": "0189a55559d49fedb231ef40329a591f45d1b66bcef3cf3b17a9bd97a5d46b9b",
+      "bytes": 648
+    },
+    "Tools/Ath9kControlClient.c": {
+      "sha256": "d114c4778ef8037f392ed0f9155b0dce2a2ed4e43b69508b9361ff2eca486269",
+      "bytes": 4883
+    },
+    "Shared/Ath9kControlABI.h": {
+      "sha256": "3a48f3990b1f05f39e6eb32adcd1c48cc1ac403096869e2714396ff06adfbbfa",
+      "bytes": 2716
+    },
+    "Shared/README.md": {
+      "sha256": "e9c97c4fae704494f9db4b1fb4def9c34cc5ad1341a7ff9c0bf7625d03185710",
+      "bytes": 827
+    },
+    "scripts/build-cli.sh": {
+      "sha256": "a34a5acda87d6c508647b1ef4d532a1e7627b1046c0e53841f9343d1c3e5d2bf",
+      "bytes": 832
+    },
+    "scripts/build-app.sh": {
+      "sha256": "b6f13cc62f9091524711b4d19fe9b36e3c863256403d5f72d11dab1fac35613c",
+      "bytes": 820
+    },
+    "scripts/run-host-tests.sh": {
+      "sha256": "0f017a262cd7f4446b5e0ac3d22dac0dd1441436df9e3b83cac80f84bffa3691",
+      "bytes": 377
+    },
+    "Ath9k Connectivity.xcodeproj/project.pbxproj": {
+      "sha256": "431264b3b3a141228ecd7d17657a5d4a38c91741486146f7ec442860e719de6f",
+      "bytes": 15775
+    },
+    "Bridge/Ath9kModel.m": {
+      "sha256": "6bffa80e9a5c8256ce76f71ab416c139a0bff01f8822541cdfb07519d3c4c135",
+      "bytes": 5179
+    },
+    "Bridge/Ath9kService.m": {
+      "sha256": "8c64ebcf1a1083a1031f2fd401667e826d82175a61703c7736d70eb285154b9e",
+      "bytes": 8554
+    },
+    "Bridge/Ath9kModel.h": {
+      "sha256": "12517aeb56712f39db331f25c0008057408e8c3c1c9b76a26b58ef1a34314a33",
+      "bytes": 445
+    },
+    "Bridge/Ath9kService.h": {
+      "sha256": "fb69ba0c895daee91e0c05383163d5a53c9b78bbfc9760cda2ef14fb5786cf18",
+      "bytes": 1194
+    },
+    "Bridge/Connectivity-Bridging-Header.h": {
+      "sha256": "f7c701b7cd6a5cfce467eadb81a25b95180424b7e8a8c1512fb985991da71dd7",
+      "bytes": 25
+    },
+    "tests/test_control_client.c": {
+      "sha256": "3225f4126f6ed3843cced8230923d1ddc4df5bcb6f9974737198875e0e0449fc",
+      "bytes": 5001
+    },
+    "Ath9k Connectivity/ConnectivityAppDelegate.swift": {
+      "sha256": "96d543bfe2216853ab1bf45e75283ba11e6a1d32e8dc2f6046198af56b239231",
+      "bytes": 1654
+    },
+    "Ath9k Connectivity/NetworkModel.swift": {
+      "sha256": "ae223b125bf1e3b3c8c1712fabcd75cc7c24625cdddf7cc0c482613db85f5475",
+      "bytes": 11270
+    },
+    "Ath9k Connectivity/Ath9k_ConnectivityApp.swift": {
+      "sha256": "9b964f028688529464ede109f73725ad6f6238ff4bbe730522136b4b4d14f0b3",
+      "bytes": 272
+    },
+    "Ath9k Connectivity/ContentView.swift": {
+      "sha256": "a650302cc0a11bd98088e5185a7569fbc7cd9246e5629513be11c366e7286ffa",
+      "bytes": 6355
+    },
+    "Ath9k Connectivity.xcodeproj/xcshareddata/xcschemes/Ath9k Connectivity.xcscheme": {
+      "sha256": "fd16ee0a2dfe33707f7030548229cfc99db8abed5af9547b43f6c477eb08e4db",
+      "bytes": 1919
+    },
+    "tests/user_shims/CommonCrypto/CommonCryptoError.h": {
+      "sha256": "8068c44e9cc42de1434b83bbccd598a0a3e3d6ac7337dad1b74c3a1ac3309850",
+      "bytes": 96
+    },
+    "tests/user_shims/CommonCrypto/CommonKeyDerivation.h": {
+      "sha256": "4f9080395796d3c63ec5b9e35a855c26b1753b5292c9bba28a84a5cd112ca9bc",
+      "bytes": 215
+    },
+    "tests/user_shims/mach/mach.h": {
+      "sha256": "338c5f05ec28ca4bed0330a5521640a61e3f68f633e65859ec2388a82216c76c",
+      "bytes": 64
+    },
+    "tests/user_shims/IOKit/IOKitLib.h": {
+      "sha256": "dfcf104862bb258b5e08edd940c36fe22392b371ca3068269ade3ac85d822158",
+      "bytes": 1689
+    },
+    "Ath9k Connectivity/Assets.xcassets/Contents.json": {
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b",
+      "bytes": 63
+    },
+    "Ath9k Connectivity/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "sha256": "a93d059297d6108109bbdf46e8424cb53bb45d141a98de62122c9ab8ec8709b7",
+      "bytes": 904
+    },
+    "Ath9k Connectivity/Assets.xcassets/AccentColor.colorset/Contents.json": {
+      "sha256": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c",
+      "bytes": 123
+    }
+  },
+  "abi_sha256": "3a48f3990b1f05f39e6eb32adcd1c48cc1ac403096869e2714396ff06adfbbfa",
+  "scope": "active source, tests, scripts and Xcode project/scheme; generated reports excluded"
+}

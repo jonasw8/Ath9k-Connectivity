@@ -1,0 +1,17 @@
+# Local build and Xcode state
+/build/
+/release-output/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local signing material
+*.p12
+*.p8
+*.key
+*.keychain-db
+*.mobileprovision
+.env

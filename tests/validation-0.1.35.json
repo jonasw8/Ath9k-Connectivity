@@ -1,0 +1,33 @@
+{
+  "versao": "0.1.35",
+  "build": 36,
+  "base": "0.1.34",
+  "kext": "1.0.0b7",
+  "swift": false,
+  "objective_c": false,
+  "observacoes": [
+    "A suíte portátil cobre C, scripts e simulações. O ramo Darwin que compila Swift e Objective-C aguarda um Mac com Xcode.",
+    "A verificação do par inclui os quatro cabeçalhos comuns, as versões dos projetos e a tradução de potência."
+  ],
+  "data": "2026-12-29",
+  "host": "Linux x86_64",
+  "python": "3.12.16",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "xcode": false,
+  "macos": false,
+  "hardware_fisico": false,
+  "testes": [
+    {
+      "comando": "sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "log": "validacao-0.1.35/portateis.log",
+      "sha256": "20a5f7ae983378782d9f6b2feb716e705b3333e24ab192f4fa8b16df32cc7c19"
+    },
+    {
+      "comando": "sh scripts/build-pair.sh --check (na raiz da kext)",
+      "saida": 0,
+      "log": "validacao-0.1.35/par.log",
+      "sha256": "007676ca81b4c0db381367ce832a2c6bbbb8f749a1f51f3ed7d6c01d6210a5ab"
+    }
+  ]
+}

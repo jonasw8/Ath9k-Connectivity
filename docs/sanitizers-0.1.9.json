@@ -1,0 +1,32 @@
+[
+  {
+    "case": "control",
+    "ASan": "passed",
+    "UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "case": "advanced",
+    "ASan": "passed",
+    "UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "case": "diagnostics",
+    "ASan": "passed",
+    "UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "case": "preparation",
+    "ASan": "passed",
+    "UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "case": "identity",
+    "ASan": "passed",
+    "UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  }
+]

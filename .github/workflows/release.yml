@@ -1,0 +1,314 @@
+name: Release Ath9k Connectivity
+
+# Manual runs build an ad hoc preview. Only a pushed version tag can publish.
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ath9k-connectivity-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    name: Testar e empacotar para Mac Intel
+    runs-on: macos-26-intel
+    if: github.event_name == 'workflow_dispatch' || github.event.deleted == false
+    timeout-minutes: 60
+    outputs:
+      bundle: ${{ steps.config.outputs.bundle }}
+      commit: ${{ steps.config.outputs.commit }}
+    env:
+      ATH9K_SIGN_IDENTITY: ${{ github.event_name == 'push' && vars.ATH9K_SIGN_IDENTITY || '' }}
+      ATH9K_SPARKLE_PUBLIC_KEY: ${{ github.event_name == 'push' && vars.SPARKLE_PUBLIC_ED_KEY || '' }}
+      OUTPUT: ${{ github.workspace }}/release-output
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Conferir projeto, versão, tag e opções de assinatura
+        id: config
+        env:
+          HAS_SPARKLE_SECRET: ${{ github.event_name == 'push' && secrets.SPARKLE_PRIVATE_ED_KEY != '' }}
+          APPLE_READY: ${{ vars.APPLE_TEAM_ID != '' && secrets.APPLE_CERTIFICATE_BASE64 != '' && secrets.APPLE_CERTIFICATE_PASSWORD != '' && secrets.APPLE_ID != '' && secrets.APPLE_NOTARY_PASSWORD != '' }}
+        run: |
+          set -euo pipefail
+          echo "bundle=ath9k-connectivity-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          project=.
+          if [[ ! -d 'Ath9k Connectivity.xcodeproj' ]]; then project='Ath9k Connectivity'; fi
+          cd "$project"
+          test -f 'Ath9k Connectivity.xcodeproj/project.pbxproj'
+          echo "PROJECT=$project" >> "$GITHUB_ENV"
+          if [[ -n "$ATH9K_SIGN_IDENTITY" && "$APPLE_READY" != true ]]; then
+            echo '::error::Complete a configuração do Developer ID e da notarização.'
+            exit 1
+          fi
+          python3 - <<'PY'
+          import base64, binascii, os, re
+          from pathlib import Path
+          env = os.environ
+          project = Path("Ath9k Connectivity.xcodeproj/project.pbxproj").read_text()
+          def setting(name, pattern):
+              values = re.findall(r'"?'+name+r'"?\s*=\s*"?([^";\s]+)"?;', project)
+              if len(values) < 2 or len(set(values)) != 1 or not re.fullmatch(pattern, values[0]):
+                  raise SystemExit("Configuração inválida ou divergente em " + name)
+              return values[0]
+          version = setting("MARKETING_VERSION", r"[0-9]+\.[0-9]+\.[0-9]+")
+          build = setting("CURRENT_PROJECT_VERSION", r"[1-9][0-9]*")
+          if env["GITHUB_EVENT_NAME"] == "push" and env["GITHUB_REF"] != "refs/tags/v"+version:
+              raise SystemExit("A tag do app deve ser v"+version)
+          if not Path("RELEASE_NOTES_"+version+".md").is_file():
+              raise SystemExit("Faltam as notas da versão "+version)
+          key = env.get("ATH9K_SPARKLE_PUBLIC_KEY", "")
+          if bool(key) != (env["HAS_SPARKLE_SECRET"] == "true"):
+              raise SystemExit("Configure SPARKLE_PUBLIC_ED_KEY e SPARKLE_PRIVATE_ED_KEY em conjunto.")
+          feed = ""
+          if key:
+              try:
+                  ok = len(base64.b64decode(key, validate=True)) == 32
+              except (ValueError, binascii.Error):
+                  ok = False
+              if not ok:
+                  raise SystemExit("SPARKLE_PUBLIC_ED_KEY inválida.")
+              feed = env["GITHUB_SERVER_URL"]+"/"+env["GITHUB_REPOSITORY"]+"/releases/latest/download/appcast.xml"
+          with open(env["GITHUB_ENV"], "a") as f:
+              print(f"VERSION={version}\nBUILD_NUMBER={build}", file=f)
+              print(f"ASSET=Ath9kConnectivity-{version}-macOS-x86_64.zip", file=f)
+              print("ATH9K_UPDATE_FEED_URL="+feed, file=f)
+          with open(env["GITHUB_OUTPUT"], "a") as f:
+              print("sparkle="+str(bool(feed)).lower(), file=f)
+          print(f"Ath9k Connectivity {version} (build {build})")
+          PY
+
+      - name: Testar componentes e integração com o macOS
+        run: |
+          cd "$PROJECT"
+          xcodebuild -version
+          sh scripts/run-host-tests.sh
+
+      - name: Importar Developer ID
+        if: env.ATH9K_SIGN_IDENTITY != ''
+        uses: Apple-Actions/import-codesign-certs@v7.2.0
+        with:
+          p12-file-base64: ${{ secrets.APPLE_CERTIFICATE_BASE64 }}
+          p12-password: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+
+      - name: Compilar e validar o aplicativo e os dois executáveis auxiliares
+        run: |
+          set -euo pipefail
+          cd "$PROJECT"
+          sh scripts/build-app.sh Release
+          app='build/Release/Ath9k Connectivity.app'
+          /usr/bin/codesign --verify --deep --strict "$app"
+          for name in 'Ath9k Connectivity' ath9k-supplicant ath9k-supplicant-cli; do
+            bin="$app/Contents/MacOS/$name"
+            test -x "$bin"
+            [[ "$(xcrun lipo -archs "$bin")" == x86_64 ]]
+          done
+          python3 - "$app/Contents/Info.plist" <<'PY'
+          import os, plistlib, sys
+          with open(sys.argv[1], "rb") as f:
+              info = plistlib.load(f)
+          expected = {
+              "CFBundleIdentifier": "br.com.jonasw8.app.Ath9k-Connectivity",
+              "CFBundleShortVersionString": os.environ["VERSION"],
+              "CFBundleVersion": os.environ["BUILD_NUMBER"],
+              "SUFeedURL": os.environ["ATH9K_UPDATE_FEED_URL"],
+              "SUPublicEDKey": os.environ["ATH9K_SPARKLE_PUBLIC_KEY"]
+          }
+          for k,v in expected.items():
+              if str(info.get(k, "")) != v:
+                  raise SystemExit("Valor divergente em "+k)
+          if not all(info.get(k) is True for k in ("SUVerifyUpdateBeforeExtraction","SURequireSignedFeed")):
+              raise SystemExit("Configuração do Sparkle inválida.")
+          PY
+
+      - name: Notarizar e anexar a aprovação da Apple
+        if: env.ATH9K_SIGN_IDENTITY != ''
+        env:
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_NOTARY_PASSWORD: ${{ secrets.APPLE_NOTARY_PASSWORD }}
+          APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID }}
+        run: |
+          set -euo pipefail
+          cd "$PROJECT"
+          app='build/Release/Ath9k Connectivity.app'
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$tmp/notary.zip"
+          xcrun notarytool submit "$tmp/notary.zip" --apple-id "$APPLE_ID" \
+            --password "$APPLE_NOTARY_PASSWORD" --team-id "$APPLE_TEAM_ID" \
+            --wait --output-format json > "$tmp/result.json"
+          python3 - "$tmp/result.json" <<'PY'
+          import json, sys
+          with open(sys.argv[1]) as f:
+              result = json.load(f)
+          if result.get("status") != "Accepted":
+              raise SystemExit("Notarização recusada. ID "+str(result.get("id")))
+          PY
+          xcrun stapler staple "$app"
+          xcrun stapler validate "$app"
+
+      - name: Gerar o ZIP e verificar a cópia extraída
+        run: |
+          set -euo pipefail
+          cd "$PROJECT"
+          mkdir "$OUTPUT"
+          app='build/Release/Ath9k Connectivity.app'
+          ditto -c -k --sequesterRsrc --keepParent "$app" "$OUTPUT/$ASSET"
+          unzip -tq "$OUTPUT/$ASSET"
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          ditto -x -k "$OUTPUT/$ASSET" "$tmp"
+          /usr/bin/codesign --verify --deep --strict "$tmp/Ath9k Connectivity.app"
+          cmp "$app/Contents/Info.plist" "$tmp/Ath9k Connectivity.app/Contents/Info.plist"
+          if [[ -n "$ATH9K_SIGN_IDENTITY" ]]; then
+            xcrun stapler validate "$tmp/Ath9k Connectivity.app"
+          fi
+
+      - name: Verificar ferramentas do Sparkle 2.9.2
+        if: steps.config.outputs.sparkle == 'true'
+        run: |
+          set -euo pipefail
+          tools=$(mktemp -d)
+          curl --proto '=https' --retry 3 -fsSL \
+            https://github.com/sparkle-project/Sparkle/releases/download/2.9.2/Sparkle-2.9.2.tar.xz \
+            -o "$tools/tools.tar.xz"
+          printf '%s  %s\n' '1cb340cbbef04c6c0d162078610c25e2221031d794a3449d89f2f56f4df77c95' \
+            "$tools/tools.tar.xz" | shasum -a 256 -c -
+          tar -xf "$tools/tools.tar.xz" -C "$tools"
+          test -x "$tools/bin/generate_appcast"
+          test -x "$tools/bin/sign_update"
+          echo "TOOLS=$tools/bin" >> "$GITHUB_ENV"
+
+      - name: Assinar e validar o feed e o ZIP do Sparkle
+        if: steps.config.outputs.sparkle == 'true'
+        env:
+          SPARKLE_PRIVATE_ED_KEY: ${{ secrets.SPARKLE_PRIVATE_ED_KEY }}
+        run: |
+          set -euo pipefail
+          : "${SPARKLE_PRIVATE_ED_KEY:?Falta a chave privada do Sparkle.}"
+          download="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$GITHUB_REF_NAME/"
+          feed="$OUTPUT/appcast.xml"
+          printf '%s\n' "$SPARKLE_PRIVATE_ED_KEY" | "$TOOLS/generate_appcast" --ed-key-file - \
+            --download-url-prefix "$download" -o "$feed" "$OUTPUT"
+          printf '%s\n' "$SPARKLE_PRIVATE_ED_KEY" | "$TOOLS/sign_update" --verify --ed-key-file - "$feed"
+          signature=$(python3 - "$feed" "$OUTPUT/$ASSET" "$download$ASSET" <<'PY'
+          import os, sys, xml.etree.ElementTree as ET
+          feed, path, url = sys.argv[1:]
+          items = ET.parse(feed).findall("./channel/item")
+          ns = "{http://www.andymatuschak.org/xml-namespaces/sparkle}"
+          if len(items)!=1 or len(items[0].findall("enclosure"))!=1:
+              raise SystemExit("O feed deve conter uma versão com um ZIP.")
+          item = items[0]
+          enc = item.find("enclosure")
+          if enc.get("url") != url or enc.get("length") != str(os.path.getsize(path)):
+              raise SystemExit("O arquivo indicado pelo feed está incorreto.")
+          for field, key in (("version","BUILD_NUMBER"),("shortVersionString","VERSION")):
+              if (item.findtext(ns+field) or enc.get(ns+field)) != os.environ[key]:
+                  raise SystemExit("Versão incorreta no feed.")
+          if not enc.get(ns+"edSignature"):
+              raise SystemExit("Assinatura do ZIP ausente.")
+          print(enc.get(ns+"edSignature"))
+          PY
+          )
+          printf '%s\n' "$SPARKLE_PRIVATE_ED_KEY" | "$TOOLS/sign_update" --verify --ed-key-file - \
+            "$OUTPUT/$ASSET" "$signature"
+          # Check against the public key actually embedded in the application.
+          unset SPARKLE_PRIVATE_ED_KEY
+          xcrun swift - "$OUTPUT/$ASSET" "$signature" "$ATH9K_SPARKLE_PUBLIC_KEY" <<'SWIFT'
+          import Foundation
+          import CryptoKit
+          let args = CommandLine.arguments
+          let archive = try Data(contentsOf: URL(fileURLWithPath: args[1]))
+          guard let sig = Data(base64Encoded: args[2]), let rawKey = Data(base64Encoded: args[3]) else { exit(1) }
+          let key = try Curve25519.Signing.PublicKey(rawRepresentation: rawKey)
+          guard key.isValidSignature(sig, for: archive) else { exit(1) }
+          SWIFT
+
+      - name: Preparar notas e somas SHA-256
+        run: |
+          set -euo pipefail
+          cp "$PROJECT/RELEASE_NOTES_$VERSION.md" "$OUTPUT/release-notes.md"
+          cd "$OUTPUT"
+          assets=("$ASSET")
+          if [[ -n "$ATH9K_UPDATE_FEED_URL" ]]; then
+            test -s appcast.xml
+            assets+=(appcast.xml)
+          fi
+          shasum -a 256 "${assets[@]}" > SHA256SUMS.txt
+          shasum -a 256 -c SHA256SUMS.txt
+          {
+            printf '\n## Distribuição deste pacote\n\n'
+            if [[ -n "$ATH9K_SIGN_IDENTITY" ]]; then
+              echo '- Assinatura Developer ID com notarização da Apple.'
+            else
+              echo '- Assinatura ad hoc, sem notarização da Apple.'
+            fi
+            if [[ -f appcast.xml ]]; then
+              echo '- Atualizações pelo Sparkle com feed assinado.'
+            else
+              echo '- Atualização manual pelo GitHub Releases.'
+            fi
+          } >> release-notes.md
+          cat release-notes.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar pacote para conferência
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.config.outputs.bundle }}
+          path: release-output/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+
+  publish:
+    name: Publicar no GitHub Releases
+    needs: build
+    if: github.event_name == 'push' && github.ref_type == 'tag' && github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Obter pacote testado
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ needs.build.outputs.bundle }}
+          path: release-output
+
+      - name: Conferir arquivos e publicar uma nova versão
+        working-directory: release-output
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILT_COMMIT: ${{ needs.build.outputs.commit }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version=${GITHUB_REF_NAME#v}
+          asset="Ath9kConnectivity-$version-macOS-x86_64.zip"
+          test -s "$asset"
+          test -s release-notes.md
+          sha256sum --strict -c SHA256SUMS.txt
+          assets=("$asset" SHA256SUMS.txt)
+          if [[ -f appcast.xml ]]; then
+            assets+=(appcast.xml)
+          fi
+          current=$(gh api "repos/$GH_REPO/commits/$GITHUB_REF_NAME" --jq '.sha')
+          if [[ "$current" != "$BUILT_COMMIT" ]]; then
+            echo '::error::A tag mudou após o checkout. O pacote foi preservado sem publicação.'
+            exit 1
+          fi
+          gh release create "$GITHUB_REF_NAME" "${assets[@]}" --repo "$GH_REPO" \
+            --verify-tag --title "Ath9k Connectivity $version" --notes-file release-notes.md --latest

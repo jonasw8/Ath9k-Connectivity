@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "77";
+	"objects" = {
+		"8D030A7D2C10000000000001" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "8D030A7D2C10000000000002";
+		};
+		"8D030A7D2C10000000000002" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"package" = "8D030A7D2C10000000000003";
+			"productName" = "Sparkle";
+		};
+		"8D030A7D2C10000000000003" = {
+			"isa" = "XCRemoteSwiftPackageReference";
+			"repositoryURL" = "https://github.com/sparkle-project/Sparkle";
+			"requirement" = {
+				"kind" = "exactVersion";
+				"version" = "2.9.2";
+			};
+		};
+		"8D030A7D2C10000000000004" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Resources/Updater-Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"DDE38ACD30A77C62009DE4FE" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "Ath9k Connectivity.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"DDE38ACF30A77C62009DE4FE" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Ath9k Connectivity";
+			"sourceTree" = "<group>";
+		};
+		"DDE38ACA30A77C62009DE4FE" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"E868C15013120262E565180B",
+				"13B1DC90C73F4B3032FA7E3D",
+				"4DADA42392485C972317C8B5",
+				"7537EDD19E1EA988CA939A54",
+				"24F1233C124BA5DB00000002",
+				"8D030A7D2C10000000000001",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DDE38AC430A77C62009DE4FE" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"DDE38ACF30A77C62009DE4FE",
+				"DDE38ACE30A77C62009DE4FE",
+				"1985D21F5627186E29D4224D",
+				"003F83558A6D94BD5DC6B825",
+				"29CBC386E9400BE79380354B",
+				"7198DE3D130DA80AB1182992",
+				"24F1233C124BA5DB00000003",
+				"8D030A7D2C10000000000004",
+			);
+			"sourceTree" = "<group>";
+		};
+		"DDE38ACE30A77C62009DE4FE" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"DDE38ACD30A77C62009DE4FE",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"DDE38ACC30A77C62009DE4FE" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "DDE38AD830A77C64009DE4FE";
+			"buildPhases" = (
+				"E1C7919D7976F051132DDA83",
+				"DDE38AC930A77C62009DE4FE",
+				"DDE38ACA30A77C62009DE4FE",
+				"DDE38ACB30A77C62009DE4FE",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"fileSystemSynchronizedGroups" = (
+				"DDE38ACF30A77C62009DE4FE",
+			);
+			"name" = "Ath9k Connectivity";
+			"packageProductDependencies" = (
+				"8D030A7D2C10000000000002",
+			);
+			"productName" = "Ath9k Connectivity";
+			"productReference" = "DDE38ACD30A77C62009DE4FE";
+			"productType" = "com.apple.product-type.application";
+		};
+		"DDE38AC530A77C62009DE4FE" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastSwiftUpdateCheck" = "2630";
+				"LastUpgradeCheck" = "2630";
+				"TargetAttributes" = {
+					"DDE38ACC30A77C62009DE4FE" = {
+						"CreatedOnToolsVersion" = "26.3";
+					};
+				};
+			};
+			"buildConfigurationList" = "DDE38AC830A77C62009DE4FE";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"en",
+				"pt-BR",
+				"Base",
+			);
+			"mainGroup" = "DDE38AC430A77C62009DE4FE";
+			"minimizedProjectReferenceProxies" = "1";
+			"packageReferences" = (
+				"8D030A7D2C10000000000003",
+			);
+			"preferredProjectObjectVersion" = "77";
+			"productRefGroup" = "DDE38ACE30A77C62009DE4FE";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"DDE38ACC30A77C62009DE4FE",
+			);
+		};
+		"DDE38ACB30A77C62009DE4FE" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"24F1233C124BA5DB00000006",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DDE38AC930A77C62009DE4FE" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+				"99B031B2E1CE3C73E3A8B062",
+				"346DE993DF6895BCD6F16DAB",
+				"460A86AF17581D641B8D4615",
+				"11647636813D0A56CB10BE20",
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"DDE38AD630A77C64009DE4FE" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS" = "YES";
+				"CLANG_ANALYZER_NONNULL" = "YES";
+				"CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION" = "YES_AGGRESSIVE";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++20";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CLANG_ENABLE_OBJC_WEAK" = "YES";
+				"CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING" = "YES";
+				"CLANG_WARN_BOOL_CONVERSION" = "YES";
+				"CLANG_WARN_COMMA" = "YES";
+				"CLANG_WARN_CONSTANT_CONVERSION" = "YES";
+				"CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS" = "YES";
+				"CLANG_WARN_DIRECT_OBJC_ISA_USAGE" = "YES_ERROR";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"CLANG_WARN_EMPTY_BODY" = "YES";
+				"CLANG_WARN_ENUM_CONVERSION" = "YES";
+				"CLANG_WARN_INFINITE_RECURSION" = "YES";
+				"CLANG_WARN_INT_CONVERSION" = "YES";
+				"CLANG_WARN_NON_LITERAL_NULL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF" = "YES";
+				"CLANG_WARN_OBJC_LITERAL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_ROOT_CLASS" = "YES_ERROR";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_RANGE_LOOP_ANALYSIS" = "YES";
+				"CLANG_WARN_STRICT_PROTOTYPES" = "YES";
+				"CLANG_WARN_SUSPICIOUS_MOVE" = "YES";
+				"CLANG_WARN_UNGUARDED_AVAILABILITY" = "YES_AGGRESSIVE";
+				"CLANG_WARN_UNREACHABLE_CODE" = "YES";
+				"CLANG_WARN__DUPLICATE_METHOD_MATCH" = "YES";
+				"COPY_PHASE_STRIP" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"ENABLE_TESTABILITY" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"GCC_DYNAMIC_NO_PIC" = "NO";
+				"GCC_NO_COMMON_BLOCKS" = "YES";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+				"GCC_PREPROCESSOR_DEFINITIONS" = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				"GCC_WARN_64_TO_32_BIT_CONVERSION" = "YES";
+				"GCC_WARN_ABOUT_RETURN_TYPE" = "YES_ERROR";
+				"GCC_WARN_UNDECLARED_SELECTOR" = "YES";
+				"GCC_WARN_UNINITIALIZED_AUTOS" = "YES_AGGRESSIVE";
+				"GCC_WARN_UNUSED_FUNCTION" = "YES";
+				"GCC_WARN_UNUSED_VARIABLE" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.7";
+				"MTL_ENABLE_DEBUG_INFO" = "INCLUDE_SOURCE";
+				"MTL_FAST_MATH" = "YES";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"SDKROOT" = "macosx";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+			};
+			"name" = "Debug";
+		};
+		"DDE38AD730A77C64009DE4FE" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS" = "YES";
+				"CLANG_ANALYZER_NONNULL" = "YES";
+				"CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION" = "YES_AGGRESSIVE";
+				"CLANG_CXX_LANGUAGE_STANDARD" = "gnu++20";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"CLANG_ENABLE_OBJC_ARC" = "YES";
+				"CLANG_ENABLE_OBJC_WEAK" = "YES";
+				"CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING" = "YES";
+				"CLANG_WARN_BOOL_CONVERSION" = "YES";
+				"CLANG_WARN_COMMA" = "YES";
+				"CLANG_WARN_CONSTANT_CONVERSION" = "YES";
+				"CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS" = "YES";
+				"CLANG_WARN_DIRECT_OBJC_ISA_USAGE" = "YES_ERROR";
+				"CLANG_WARN_DOCUMENTATION_COMMENTS" = "YES";
+				"CLANG_WARN_EMPTY_BODY" = "YES";
+				"CLANG_WARN_ENUM_CONVERSION" = "YES";
+				"CLANG_WARN_INFINITE_RECURSION" = "YES";
+				"CLANG_WARN_INT_CONVERSION" = "YES";
+				"CLANG_WARN_NON_LITERAL_NULL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF" = "YES";
+				"CLANG_WARN_OBJC_LITERAL_CONVERSION" = "YES";
+				"CLANG_WARN_OBJC_ROOT_CLASS" = "YES_ERROR";
+				"CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER" = "YES";
+				"CLANG_WARN_RANGE_LOOP_ANALYSIS" = "YES";
+				"CLANG_WARN_STRICT_PROTOTYPES" = "YES";
+				"CLANG_WARN_SUSPICIOUS_MOVE" = "YES";
+				"CLANG_WARN_UNGUARDED_AVAILABILITY" = "YES_AGGRESSIVE";
+				"CLANG_WARN_UNREACHABLE_CODE" = "YES";
+				"CLANG_WARN__DUPLICATE_METHOD_MATCH" = "YES";
+				"COPY_PHASE_STRIP" = "NO";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"ENABLE_NS_ASSERTIONS" = "NO";
+				"ENABLE_STRICT_OBJC_MSGSEND" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"GCC_C_LANGUAGE_STANDARD" = "gnu17";
+				"GCC_NO_COMMON_BLOCKS" = "YES";
+				"GCC_WARN_64_TO_32_BIT_CONVERSION" = "YES";
+				"GCC_WARN_ABOUT_RETURN_TYPE" = "YES_ERROR";
+				"GCC_WARN_UNDECLARED_SELECTOR" = "YES";
+				"GCC_WARN_UNINITIALIZED_AUTOS" = "YES_AGGRESSIVE";
+				"GCC_WARN_UNUSED_FUNCTION" = "YES";
+				"GCC_WARN_UNUSED_VARIABLE" = "YES";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"MACOSX_DEPLOYMENT_TARGET" = "15.7";
+				"MTL_ENABLE_DEBUG_INFO" = "NO";
+				"MTL_FAST_MATH" = "YES";
+				"SDKROOT" = "macosx";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+			};
+			"name" = "Release";
+		};
+		"DDE38AD930A77C64009DE4FE" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"CODE_SIGN_STYLE" = "Manual";
+				"COMBINE_HIDPI_IMAGES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "38";
+				"DEVELOPMENT_TEAM" = "";
+				"ENABLE_APP_SANDBOX" = "NO";
+				"ENABLE_PREVIEWS" = "YES";
+				"ENABLE_USER_SELECTED_FILES" = "readonly";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Resources/Updater-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Ath9k Connectivity";
+				"INFOPLIST_KEY_NSHumanReadableCopyright" = "";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				"MACOSX_DEPLOYMENT_TARGET" = "11.5";
+				"MARKETING_VERSION" = "1.0.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "br.com.jonasw8.app.Ath9k-Connectivity";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PROVISIONING_PROFILE_SPECIFIER" = "";
+				"REGISTER_APP_GROUPS" = "NO";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "NO";
+				"SWIFT_APPROACHABLE_CONCURRENCY" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"ARCHS" = "x86_64";
+				"CODE_SIGN_IDENTITY" = "-";
+				"INFOPLIST_KEY_LSUIElement" = "YES";
+				"SWIFT_OBJC_BRIDGING_HEADER" = "$(SRCROOT)/Bridge/Connectivity-Bridging-Header.h";
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "NO";
+			};
+			"name" = "Debug";
+		};
+		"DDE38ADA30A77C64009DE4FE" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+				"CODE_SIGN_STYLE" = "Manual";
+				"COMBINE_HIDPI_IMAGES" = "YES";
+				"CURRENT_PROJECT_VERSION" = "38";
+				"DEVELOPMENT_TEAM" = "";
+				"ENABLE_APP_SANDBOX" = "NO";
+				"ENABLE_PREVIEWS" = "YES";
+				"ENABLE_USER_SELECTED_FILES" = "readonly";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Resources/Updater-Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Ath9k Connectivity";
+				"INFOPLIST_KEY_NSHumanReadableCopyright" = "";
+				"LD_RUNPATH_SEARCH_PATHS" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				"MACOSX_DEPLOYMENT_TARGET" = "11.5";
+				"MARKETING_VERSION" = "1.0.0";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "br.com.jonasw8.app.Ath9k-Connectivity";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"PROVISIONING_PROFILE_SPECIFIER" = "";
+				"REGISTER_APP_GROUPS" = "NO";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "NO";
+				"SWIFT_APPROACHABLE_CONCURRENCY" = "YES";
+				"SWIFT_EMIT_LOC_STRINGS" = "YES";
+				"SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY" = "YES";
+				"SWIFT_VERSION" = "5.0";
+				"ARCHS" = "x86_64";
+				"CODE_SIGN_IDENTITY" = "-";
+				"INFOPLIST_KEY_LSUIElement" = "YES";
+				"SWIFT_OBJC_BRIDGING_HEADER" = "$(SRCROOT)/Bridge/Connectivity-Bridging-Header.h";
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "NO";
+			};
+			"name" = "Release";
+		};
+		"DDE38AC830A77C62009DE4FE" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"DDE38AD630A77C64009DE4FE",
+				"DDE38AD730A77C64009DE4FE",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"DDE38AD830A77C64009DE4FE" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"DDE38AD930A77C64009DE4FE",
+				"DDE38ADA30A77C64009DE4FE",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"EF1EF9700B8F2D6419559736" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kModel.h";
+			"sourceTree" = "<group>";
+		};
+		"473251A3BD64E0D853DD71D9" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.objc";
+			"path" = "Ath9kModel.m";
+			"sourceTree" = "<group>";
+		};
+		"99B031B2E1CE3C73E3A8B062" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "473251A3BD64E0D853DD71D9";
+		};
+		"6CE94A3FA077B234BC2BA129" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kScanResults.h";
+			"sourceTree" = "<group>";
+		};
+		"7FE358CD5A79858FB191EE17" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kService.h";
+			"sourceTree" = "<group>";
+		};
+		"EF35A6765FD392DAF68D4F1D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.objc";
+			"path" = "Ath9kService.m";
+			"sourceTree" = "<group>";
+		};
+		"346DE993DF6895BCD6F16DAB" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EF35A6765FD392DAF68D4F1D";
+		};
+		"1169B2099AAB5B0770A7228D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Connectivity-Bridging-Header.h";
+			"sourceTree" = "<group>";
+		};
+		"1985D21F5627186E29D4224D" = {
+			"isa" = "PBXGroup";
+			"path" = "Bridge";
+			"sourceTree" = "<group>";
+			"children" = (
+				"EF1EF9700B8F2D6419559736",
+				"473251A3BD64E0D853DD71D9",
+				"6CE94A3FA077B234BC2BA129",
+				"7FE358CD5A79858FB191EE17",
+				"EF35A6765FD392DAF68D4F1D",
+				"1169B2099AAB5B0770A7228D",
+			);
+		};
+		"85ED5AC5E322C689765233C2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kControlClient.c";
+			"sourceTree" = "<group>";
+		};
+		"460A86AF17581D641B8D4615" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "85ED5AC5E322C689765233C2";
+		};
+		"532EA17F8C56501969FB1CC5" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kControlClient.h";
+			"sourceTree" = "<group>";
+		};
+		"70DEFD757B2132C747E1B21E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.objc";
+			"path" = "ath9kctl.m";
+			"sourceTree" = "<group>";
+		};
+		"003F83558A6D94BD5DC6B825" = {
+			"isa" = "PBXGroup";
+			"path" = "Tools";
+			"sourceTree" = "<group>";
+			"children" = (
+				"85ED5AC5E322C689765233C2",
+				"170246AE7D6A7DDFE69DDAD3",
+				"532EA17F8C56501969FB1CC5",
+				"70DEFD757B2132C747E1B21E",
+			);
+		};
+		"1B828B0804576AB07971B27D" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.h";
+			"path" = "Ath9kControlABI.h";
+			"sourceTree" = "<group>";
+		};
+		"29CBC386E9400BE79380354B" = {
+			"isa" = "PBXGroup";
+			"path" = "Shared";
+			"sourceTree" = "<group>";
+			"children" = (
+				"1B828B0804576AB07971B27D",
+			);
+		};
+		"6874D6AF053948CE0917B39B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Foundation.framework";
+			"path" = "System/Library/Frameworks/Foundation.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"E868C15013120262E565180B" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6874D6AF053948CE0917B39B";
+		};
+		"6343F50BCC79417D1547BC51" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreFoundation.framework";
+			"path" = "System/Library/Frameworks/CoreFoundation.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"13B1DC90C73F4B3032FA7E3D" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "6343F50BCC79417D1547BC51";
+		};
+		"68A41C76A7C7D04687B006C6" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "IOKit.framework";
+			"path" = "System/Library/Frameworks/IOKit.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"4DADA42392485C972317C8B5" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "68A41C76A7C7D04687B006C6";
+		};
+		"FE46037FA8B7659D776943D1" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "Security.framework";
+			"path" = "System/Library/Frameworks/Security.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"7537EDD19E1EA988CA939A54" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "FE46037FA8B7659D776943D1";
+		};
+		"24F1233C124BA5DB00000001" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "wrapper.framework";
+			"name" = "CoreWLAN.framework";
+			"path" = "System/Library/Frameworks/CoreWLAN.framework";
+			"sourceTree" = "SDKROOT";
+		};
+		"24F1233C124BA5DB00000002" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "24F1233C124BA5DB00000001";
+		};
+		"24F1233C124BA5DB00000003" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json.xcstrings";
+			"path" = "Resources/Localizable.xcstrings";
+			"sourceTree" = "<group>";
+		};
+		"24F1233C124BA5DB00000006" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "24F1233C124BA5DB00000003";
+		};
+		"7198DE3D130DA80AB1182992" = {
+			"isa" = "PBXGroup";
+			"name" = "Frameworks";
+			"sourceTree" = "<group>";
+			"children" = (
+				"6874D6AF053948CE0917B39B",
+				"6343F50BCC79417D1547BC51",
+				"68A41C76A7C7D04687B006C6",
+				"FE46037FA8B7659D776943D1",
+				"24F1233C124BA5DB00000001",
+			);
+		};
+		"E1C7919D7976F051132DDA83" = {
+			"isa" = "PBXShellScriptBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"inputPaths" = (
+			);
+			"outputPaths" = (
+			);
+			"name" = "Build and embed Ath9k supplicant";
+			"runOnlyForDeploymentPostprocessing" = "0";
+			"shellPath" = "/bin/sh";
+			"shellScript" = "set -eu\nsh \"$SRCROOT/scripts/build-supplicant.sh\"\nmkdir -p \"$TARGET_BUILD_DIR/$EXECUTABLE_FOLDER_PATH\"\nfor tool in ath9k-supplicant ath9k-supplicant-cli; do\n cp \"$SRCROOT/build/supplicant-bin/$tool\" \"$TARGET_BUILD_DIR/$EXECUTABLE_FOLDER_PATH/$tool\"\n /usr/bin/codesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY:--}\" \"$TARGET_BUILD_DIR/$EXECUTABLE_FOLDER_PATH/$tool\"\ndone\n";
+			"alwaysOutOfDate" = "1";
+		};
+		"170246AE7D6A7DDFE69DDAD3" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.c.c";
+			"path" = "Ath9kAuthDiagnostics.c";
+			"sourceTree" = "<group>";
+		};
+		"11647636813D0A56CB10BE20" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "170246AE7D6A7DDFE69DDAD3";
+		};
+	};
+	"rootObject" = "DDE38AC530A77C62009DE4FE";
+}

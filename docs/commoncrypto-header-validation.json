@@ -1,0 +1,7 @@
+{
+  "app_version": "0.1.2",
+  "regression_without_include": "reproduced: kCCSuccess undeclared",
+  "host_transport_test": "passed",
+  "kernel_abi": "unchanged",
+  "native_build": "pending on user Mac"
+}

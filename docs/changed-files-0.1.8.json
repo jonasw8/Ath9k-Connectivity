@@ -1,0 +1,89 @@
+{
+  "baseline": "Ath9kConnectivity-0.1.7.zip",
+  "files": [
+    {
+      "kind": "modified",
+      "path": "Ath9k Connectivity.xcodeproj/project.pbxproj"
+    },
+    {
+      "kind": "modified",
+      "path": "Ath9k Connectivity/AdvancedConnection.swift"
+    },
+    {
+      "kind": "modified",
+      "path": "Ath9k Connectivity/AuthenticatorOutput.swift"
+    },
+    {
+      "kind": "modified",
+      "path": "README.md"
+    },
+    {
+      "kind": "added",
+      "path": "RELEASE_NOTES_0.1.8.md"
+    },
+    {
+      "kind": "modified",
+      "path": "Supplicant/UPSTREAM.md"
+    },
+    {
+      "kind": "added",
+      "path": "Supplicant/l2_packet_ath9kmac.c"
+    },
+    {
+      "kind": "modified",
+      "path": "Supplicant/prepare.py"
+    },
+    {
+      "kind": "modified",
+      "path": "Tools/Ath9kAuthDiagnostics.c"
+    },
+    {
+      "kind": "modified",
+      "path": "Tools/Ath9kAuthDiagnostics.h"
+    },
+    {
+      "kind": "added",
+      "path": "VALIDATION_0.1.8.json"
+    },
+    {
+      "kind": "added",
+      "path": "docs/changed-files-0.1.8.json"
+    },
+    {
+      "kind": "added",
+      "path": "docs/sae-peer-0.1.8.json"
+    },
+    {
+      "kind": "added",
+      "path": "docs/sanitizers-0.1.8.json"
+    },
+    {
+      "kind": "modified",
+      "path": "scripts/collect-auth-diagnostics.sh"
+    },
+    {
+      "kind": "modified",
+      "path": "scripts/run-host-tests.sh"
+    },
+    {
+      "kind": "added",
+      "path": "scripts/run-sae-peer-tests.py"
+    },
+    {
+      "kind": "modified",
+      "path": "tests/test_auth_diagnostics.c"
+    },
+    {
+      "kind": "added",
+      "path": "tests/test_l2_identity.c"
+    },
+    {
+      "kind": "added",
+      "path": "tests/test_sae_peer.c"
+    },
+    {
+      "kind": "added",
+      "path": "tests/test_upstream_modules.c"
+    }
+  ]
+}

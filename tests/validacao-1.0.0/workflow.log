@@ -1,0 +1,8 @@
+YAML, jobs, permissions, tags, Bash and embedded Python syntax OK
+Rejected mismatched tags, non-stable tags, partial or malformed update keys and incomplete Developer ID settings
+Rejected divergent Xcode builds and missing notes
+Rejected wrong binary architecture and bundle version using test doubles
+Manual preview on nested project layout prepared a local archive, no release requested
+Tag v1.0.0 with ad hoc signing: ZIP and SHA-256 list, moved tag and corrupt ZIP rejected, mock gh verified
+Optional paths simulated: notary rejection, appcast mismatch, a signed-feed layout and mock gh asset arguments
+No network, Xcode, real signing, Swift execution, notarization or publication in these workflow tests

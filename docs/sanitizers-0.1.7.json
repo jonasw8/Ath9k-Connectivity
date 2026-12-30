@@ -1,0 +1,22 @@
+[
+  {
+    "test": "test_control_client",
+    "ASan_UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "test": "test_advanced_client",
+    "ASan_UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "test": "test_auth_diagnostics",
+    "ASan_UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  },
+  {
+    "test": "test_sme_preparation",
+    "ASan_UBSan": "passed",
+    "LSan": "disabled: host ptrace restriction"
+  }
+]

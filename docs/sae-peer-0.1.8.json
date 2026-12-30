@@ -1,0 +1,84 @@
+[
+  {
+    "case": "positive",
+    "group": 19,
+    "sae_pwe": 0,
+    "result": "passed"
+  },
+  {
+    "case": "wrong-password",
+    "group": 19,
+    "sae_pwe": 0,
+    "result": "passed"
+  },
+  {
+    "case": "baseline",
+    "group": 19,
+    "sae_pwe": 0,
+    "result": "reproduced Confirm failure"
+  },
+  {
+    "case": "positive",
+    "group": 19,
+    "sae_pwe": 1,
+    "result": "passed"
+  },
+  {
+    "case": "wrong-password",
+    "group": 19,
+    "sae_pwe": 1,
+    "result": "passed"
+  },
+  {
+    "case": "baseline",
+    "group": 19,
+    "sae_pwe": 1,
+    "result": "reproduced Confirm failure"
+  },
+  {
+    "case": "positive",
+    "group": 19,
+    "sae_pwe": 2,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 20,
+    "sae_pwe": 0,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 20,
+    "sae_pwe": 1,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 20,
+    "sae_pwe": 2,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 21,
+    "sae_pwe": 0,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 21,
+    "sae_pwe": 1,
+    "result": "passed"
+  },
+  {
+    "case": "positive",
+    "group": 21,
+    "sae_pwe": 2,
+    "result": "passed"
+  },
+  {
+    "case": "complete upstream modules",
+    "result": "passed"
+  }
+]

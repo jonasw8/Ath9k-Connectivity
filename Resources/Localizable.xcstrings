@@ -1,0 +1,2242 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Limits for the current connection. TX is the last descriptor. These are software values.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limites da conexão atual. TX indica o último descritor. Os valores vêm do software."
+          }
+        }
+      }
+    },
+    "Requested %@ · HAL %@ · TX %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pedido %@ · HAL %@ · TX %@"
+          }
+        }
+      }
+    },
+    "%@ · Incompatible": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Incompatível"
+          }
+        }
+      }
+    },
+    "%@ · RX/TX %@/%@ Mbps": {
+      "comment": "Arguments are the formatted channel width, RX rate and TX rate.",
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · RX/TX %@/%@ Mbps"
+          }
+        }
+      }
+    },
+    "%@ · DFS · Client": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · DFS · Cliente"
+          }
+        }
+      }
+    },
+    "%@ · DFS · Receive only": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · DFS · Somente recepção"
+          }
+        }
+      }
+    },
+    "%@ · Receive-only channel": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Canal sem transmissão"
+          }
+        }
+      }
+    },
+    "%ld MHz": {
+      "comment": "The channel width of the connection, given in MHz.",
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%ld MHz"
+          }
+        }
+      }
+    },
+    "(hidden network)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(rede oculta)"
+          }
+        }
+      }
+    },
+    "802.11 authentication with the access point timed out.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A autenticação 802.11 com o ponto de acesso expirou."
+          }
+        }
+      }
+    },
+    "802.1X Settings…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes 802.1X…"
+          }
+        }
+      }
+    },
+    "802.1X credentials": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Credenciais 802.1X"
+          }
+        }
+      }
+    },
+    "Access point BSSID": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BSSID do ponto de acesso"
+          }
+        }
+      }
+    },
+    "Adapter stopped": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaptador interrompido"
+          }
+        }
+      }
+    },
+    "Adapter unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaptador indisponível"
+          }
+        }
+      }
+    },
+    "Aggregate small frames": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agregar quadros pequenos"
+          }
+        }
+      }
+    },
+    "Allow Ath9k Connectivity in Login Items to launch it at login.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorize o Ath9k Connectivity nos Itens de Início para abri-lo ao entrar na sessão."
+          }
+        }
+      }
+    },
+    "Allow HT40": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir HT40"
+          }
+        }
+      }
+    },
+    "Association or the key handshake timed out.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A associação ou a troca de chaves com o ponto de acesso expirou."
+          }
+        }
+      }
+    },
+    "Association requested.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associação solicitada."
+          }
+        }
+      }
+    },
+    "Association response received.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resposta de associação recebida."
+          }
+        }
+      }
+    },
+    "Ath9k Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes da Ath9k"
+          }
+        }
+      }
+    },
+    "Ath9k Settings…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes da Ath9k…"
+          }
+        }
+      }
+    },
+    "Ath9k Wi‑Fi": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi‑Fi Ath9k"
+          }
+        }
+      }
+    },
+    "Ath9k control error %@ (%@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro no controle da Ath9k %@ (%@)."
+          }
+        }
+      }
+    },
+    "Ath9kMac was not found. Load version 0.0.65 or later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ath9kMac não encontrada. Carregue a kext 0.0.65 ou posterior."
+          }
+        }
+      }
+    },
+    "Authentication accepted. Waiting for radio calibration and frame queuing.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticação aceita. Aguardando calibração do rádio e enfileiramento do quadro."
+          }
+        }
+      }
+    },
+    "Authentication frame queued. Waiting for a response.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadro de autenticação enfileirado. Aguardando resposta."
+          }
+        }
+      }
+    },
+    "Authentication response received. The authenticator will validate it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resposta de autenticação recebida. O autenticador vai validá-la."
+          }
+        }
+      }
+    },
+    "Authenticator exited with code %d. %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador encerrou com o código %d. %@"
+          }
+        }
+      }
+    },
+    "Authenticator started. Waiting for network authorization.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Processo do autenticador iniciado. Aguardando a autorização da rede."
+          }
+        }
+      }
+    },
+    "Authenticator terminated with signal %d. %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador encerrou com o sinal %d. %@"
+          }
+        }
+      }
+    },
+    "Authenticator unavailable.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticador indisponível."
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automático"
+          }
+        }
+      }
+    },
+    "Automatic roaming": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roaming automático"
+          }
+        }
+      }
+    },
+    "Available networks": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redes disponíveis"
+          }
+        }
+      }
+    },
+    "Back": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar"
+          }
+        }
+      }
+    },
+    "CA certificate (PEM)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificado da CA (PEM)"
+          }
+        }
+      }
+    },
+    "CCMP, TKIP group cipher": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CCMP, TKIP de grupo"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Cancel scan": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar busca"
+          }
+        }
+      }
+    },
+    "Channel": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal"
+          }
+        }
+      }
+    },
+    "Channel %ld · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal %ld · %@"
+          }
+        }
+      }
+    },
+    "Check for Updates…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar atualizações…"
+          }
+        }
+      }
+    },
+    "Checking adapter…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificando adaptador…"
+          }
+        }
+      }
+    },
+    "Client certificate (PEM)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificado do cliente (PEM)"
+          }
+        }
+      }
+    },
+    "Client private key (PEM)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chave privada do cliente (PEM)"
+          }
+        }
+      }
+    },
+    "Connect": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Connected. The password could not be saved (%@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado. Não foi possível salvar a senha (%@)."
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar"
+          }
+        }
+      }
+    },
+    "Could not create the private configuration file.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível criar a configuração privada."
+          }
+        }
+      }
+    },
+    "Could not update the login item. %@": {
+      "comment": "The last argument is the system error description.",
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível atualizar o item de início. %@"
+          }
+        }
+      }
+    },
+    "Country override": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "País do rádio (manual)"
+          }
+        }
+      }
+    },
+    "Cut": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recortar"
+          }
+        }
+      }
+    },
+    "Detect from network": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detectar pela rede"
+          }
+        }
+      }
+    },
+    "Disconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconectar"
+          }
+        }
+      }
+    },
+    "Disconnected": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconectado"
+          }
+        }
+      }
+    },
+    "Driver MAC verified.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAC do driver validado."
+          }
+        }
+      }
+    },
+    "Driver authentication": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticação da kext"
+          }
+        }
+      }
+    },
+    "EAP method": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Método EAP"
+          }
+        }
+      }
+    },
+    "EAP requires an identity, a CA certificate and the expected server name.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EAP exige identidade, certificado da CA e nome esperado do servidor."
+          }
+        }
+      }
+    },
+    "EAP-TLS requires a readable client certificate and private key.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EAP-TLS exige certificado do cliente e chave privada legíveis."
+          }
+        }
+      }
+    },
+    "Edit": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
+        }
+      }
+    },
+    "Enables periodic scans on the next connection through the external authenticator.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativa buscas periódicas na próxima conexão pelo autenticador externo."
+          }
+        }
+      }
+    },
+    "Enhanced Open (OWE)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rede aberta com OWE"
+          }
+        }
+      }
+    },
+    "Enter a WPA2 password of 8–63 bytes or a 64-character hexadecimal PSK.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe uma senha WPA2 de 8–63 bytes ou uma PSK hexadecimal de 64 caracteres."
+          }
+        }
+      }
+    },
+    "Enter a WPA2 password of 8–63 bytes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe uma senha WPA2 de 8–63 bytes."
+          }
+        }
+      }
+    },
+    "Enter an SSID of up to 32 bytes and a supported channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe um SSID de até 32 bytes e um canal suportado."
+          }
+        }
+      }
+    },
+    "Enter the EAP password.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe a senha EAP."
+          }
+        }
+      }
+    },
+    "Enter the SAE password.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe a senha SAE."
+          }
+        }
+      }
+    },
+    "Enter the access point's channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe o canal do ponto de acesso."
+          }
+        }
+      }
+    },
+    "Enter the two-letter code for your location. Leave empty for automatic detection.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe o código de duas letras do país onde o rádio está em uso. Deixe em branco para detecção automática."
+          }
+        }
+      }
+    },
+    "Enterprise (802.1X)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterprise (802.1X)"
+          }
+        }
+      }
+    },
+    "Enterprise (Suite B)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterprise (Suite B)"
+          }
+        }
+      }
+    },
+    "Error %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro %d"
+          }
+        }
+      }
+    },
+    "Example · 02:11:22:33:44:55": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exemplo · 02:11:22:33:44:55"
+          }
+        }
+      }
+    },
+    "External authenticator": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticador externo"
+          }
+        }
+      }
+    },
+    "Forget": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquecer"
+          }
+        }
+      }
+    },
+    "Forget the last network?": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquecer última rede?"
+          }
+        }
+      }
+    },
+    "Forget…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquecer…"
+          }
+        }
+      }
+    },
+    "Hardware CCMP for RX": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CCMP por hardware na recepção"
+          }
+        }
+      }
+    },
+    "Hardware CCMP for TX": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CCMP por hardware na transmissão"
+          }
+        }
+      }
+    },
+    "Identity": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identidade"
+          }
+        }
+      }
+    },
+    "Incompatible control response. Rebuild the app and driver from matching sources.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resposta de controle incompatível. Recompile app e kext a partir de versões compatíveis."
+          }
+        }
+      }
+    },
+    "Install an Ath9k Connectivity release configured for GitHub updates.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instale uma versão do Ath9k Connectivity configurada para receber atualizações do GitHub."
+          }
+        }
+      }
+    },
+    "Invalid network profile or interface.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil ou interface inválidos."
+          }
+        }
+      }
+    },
+    "Invalid security information": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informação de segurança inválida"
+          }
+        }
+      }
+    },
+    "Keychain operation failed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha no Acesso às Chaves."
+          }
+        }
+      }
+    },
+    "Last SAE response was transaction %u with status %u.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A última resposta SAE foi a transação %u com status %u."
+          }
+        }
+      }
+    },
+    "Last failure was operation %u, IOKit %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A última falha ocorreu na operação %u, IOKit %@."
+          }
+        }
+      }
+    },
+    "Last network": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última rede"
+          }
+        }
+      }
+    },
+    "Last network · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última rede · %@"
+          }
+        }
+      }
+    },
+    "Latest driver reply · %ld\nListed with unicast CCMP · %ld\nIncompatible · %ld\nChannels in the list · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última resposta da kext · %ld\nNa lista com CCMP individual · %ld\nIncompatíveis · %ld\nCanais na lista · %@"
+          }
+        }
+      }
+    },
+    "Launch at login": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar com o sistema"
+          }
+        }
+      }
+    },
+    "Leave blank to use the saved password if available.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em branco, usa a senha salva, se houver."
+          }
+        }
+      }
+    },
+    "Legacy privacy (possible WEP)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segurança legada (possível WEP)"
+          }
+        }
+      }
+    },
+    "Longest authentication and association took %u ms.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A autenticação e a associação mais demoradas levaram %u ms."
+          }
+        }
+      }
+    },
+    "Longest radio preparation took %u ms.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A preparação mais demorada do rádio levou %u ms."
+          }
+        }
+      }
+    },
+    "Longest scan took %u ms.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A busca mais demorada levou %u ms."
+          }
+        }
+      }
+    },
+    "Looking for access points": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Procurando pontos de acesso"
+          }
+        }
+      }
+    },
+    "Manual connection": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conexão manual"
+          }
+        }
+      }
+    },
+    "Network": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rede"
+          }
+        }
+      }
+    },
+    "Network name (SSID)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da rede (SSID)"
+          }
+        }
+      }
+    },
+    "Network password": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senha da rede"
+          }
+        }
+      }
+    },
+    "No compatible beacon arrived in time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum anúncio compatível do ponto de acesso chegou a tempo."
+          }
+        }
+      }
+    },
+    "No connection": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem conexão"
+          }
+        }
+      }
+    },
+    "No networks found": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma rede encontrada"
+          }
+        }
+      }
+    },
+    "No saved profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum perfil salvo"
+          }
+        }
+      }
+    },
+    "Open": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aberta"
+          }
+        }
+      }
+    },
+    "Open Login Items…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Itens de Início…"
+          }
+        }
+      }
+    },
+    "Open network": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rede aberta"
+          }
+        }
+      }
+    },
+    "Open the app in the active local macOS session.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use o app na sessão local ativa do macOS."
+          }
+        }
+      }
+    },
+    "Options": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opções"
+          }
+        }
+      }
+    },
+    "Other network": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outra rede"
+          }
+        }
+      }
+    },
+    "Other network…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outra rede…"
+          }
+        }
+      }
+    },
+    "Paste": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colar"
+          }
+        }
+      }
+    },
+    "Port authorization requested. Waiting for the link.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorização da porta solicitada. Aguardando o link."
+          }
+        }
+      }
+    },
+    "Automatic power limit": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite automático de potência"
+          }
+        }
+      }
+    },
+    "Power limit · %ld dBm": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite de potência · %ld dBm"
+          }
+        }
+      }
+    },
+    "Power saving": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Economizar energia"
+          }
+        }
+      }
+    },
+    "Prefer the external authenticator": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferir autenticador externo"
+          }
+        }
+      }
+    },
+    "Preferred authentication": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticação preferida"
+          }
+        }
+      }
+    },
+    "Private key passphrase (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senha da chave privada (opcional)"
+          }
+        }
+      }
+    },
+    "Quit Ath9k Connectivity": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair do Ath9k Connectivity"
+          }
+        }
+      }
+    },
+    "RADIUS server DNS name": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome DNS do servidor RADIUS"
+          }
+        }
+      }
+    },
+    "RSN (CCMP unavailable for unicast)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RSN (sem CCMP no tráfego individual)"
+          }
+        }
+      }
+    },
+    "RSN (CCMP, TKIP group cipher)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RSN (CCMP, TKIP de grupo)"
+          }
+        }
+      }
+    },
+    "RSN (TKIP group cipher)": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RSN (TKIP de grupo)"
+          }
+        }
+      }
+    },
+    "Radio": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rádio"
+          }
+        }
+      }
+    },
+    "Radio country": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "País do rádio"
+          }
+        }
+      }
+    },
+    "Reconnect": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconectar"
+          }
+        }
+      }
+    },
+    "Requires macOS 13 or later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requer macOS 13 ou posterior."
+          }
+        }
+      }
+    },
+    "SAE Commit requested %u, ACK %u, no ACK %u. Confirm requested %u, ACK %u, no ACK %u. Retries %u.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SAE Commit pedidos %u, ACK %u, sem ACK %u. Confirm pedidos %u, ACK %u, sem ACK %u. Retransmissões %u."
+          }
+        }
+      }
+    },
+    "Save in Keychain": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar no Acesso às Chaves"
+          }
+        }
+      }
+    },
+    "Save passwords in Keychain": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar senhas no Acesso às Chaves"
+          }
+        }
+      }
+    },
+    "Scan finished and results were delivered to the authenticator.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca concluída. Resultados entregues ao autenticador."
+          }
+        }
+      }
+    },
+    "Scan for networks": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar redes"
+          }
+        }
+      }
+    },
+    "Scan requested.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Busca solicitada."
+          }
+        }
+      }
+    },
+    "Scanning for networks…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando redes…"
+          }
+        }
+      }
+    },
+    "Scans %u. Auth requested %u, queued %u, responses %u. Association responses %u.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscas %u. Pedidos de autenticação %u, enfileirados %u, respostas %u. Respostas de associação %u."
+          }
+        }
+      }
+    },
+    "Security": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segurança"
+          }
+        }
+      }
+    },
+    "Select All": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar Tudo"
+          }
+        }
+      }
+    },
+    "Shut down your Mac completely, then turn it back on.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desligue o computador completamente e ligue-o novamente."
+          }
+        }
+      }
+    },
+    "Sleeping": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em repouso"
+          }
+        }
+      }
+    },
+    "Stage %u, IOKit %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etapa %u, IOKit %@."
+          }
+        }
+      }
+    },
+    "The Ath9k interface is disabled in Network settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A interface Ath9k está desativada nos Ajustes de Rede."
+          }
+        }
+      }
+    },
+    "The Ath9kMac driver was not found.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kext Ath9kMac não foi encontrada."
+          }
+        }
+      }
+    },
+    "The access point did not acknowledge the final WPA2 message.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ponto de acesso não confirmou a última mensagem WPA2."
+          }
+        }
+      }
+    },
+    "The access point does not advertise the selected security mode.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ponto de acesso não anuncia o modo de segurança selecionado."
+          }
+        }
+      }
+    },
+    "The app checks macOS Wi-Fi and uses the world profile when no country is available.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app consulta o Wi-Fi do macOS e usa o perfil mundial quando o país está indisponível."
+          }
+        }
+      }
+    },
+    "The app is missing its authenticator. Run scripts/build-supplicant.sh and rebuild.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador não foi incorporado ao app. Execute scripts/build-supplicant.sh e recompile."
+          }
+        }
+      }
+    },
+    "The ath9kmac backend is missing from the authenticator. Rebuild the app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O backend ath9kmac não está registrado no autenticador. Recompile o app."
+          }
+        }
+      }
+    },
+    "The authenticator could not create its local control socket.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador não conseguiu criar seu socket de controle local."
+          }
+        }
+      }
+    },
+    "The authenticator could not initialize cryptography.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A inicialização criptográfica do autenticador falhou."
+          }
+        }
+      }
+    },
+    "The authenticator could not initialize its interface.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A inicialização da interface do autenticador falhou."
+          }
+        }
+      }
+    },
+    "The authenticator is still shutting down. Try again shortly.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador ainda está encerrando. Aguarde para tentar novamente."
+          }
+        }
+      }
+    },
+    "The authenticator network identity or EAPOL path is invalid.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A identidade de rede ou o caminho EAPOL do autenticador é inválido."
+          }
+        }
+      }
+    },
+    "The authenticator rejected its configuration file.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador rejeitou o arquivo de configuração."
+          }
+        }
+      }
+    },
+    "The authenticator reported a connection. Check the driver link and DHCP.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador informou conexão concluída. Confira o link e DHCP."
+          }
+        }
+      }
+    },
+    "The authenticator reported a disconnection.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticador informou desconexão."
+          }
+        }
+      }
+    },
+    "The channel or power is outside the country or EEPROM limits.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal ou potência fora dos limites do país ou da EEPROM."
+          }
+        }
+      }
+    },
+    "The current radio policy does not allow transmission on this channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A transmissão está indisponível neste canal com a política atual."
+          }
+        }
+      }
+    },
+    "The driver did not confirm 802.11 association in time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kext não confirmou a associação 802.11 no prazo."
+          }
+        }
+      }
+    },
+    "The driver event queue overflowed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A fila de eventos do driver ficou cheia."
+          }
+        }
+      }
+    },
+    "The driver processed WPA2 message 1 but did not complete message 3.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kext processou a primeira mensagem WPA2, mas não concluiu a mensagem 3."
+          }
+        }
+      }
+    },
+    "The driver refused to grant control to the authenticator.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kext recusou o controle ao autenticador."
+          }
+        }
+      }
+    },
+    "The driver reply does not match the authenticator ABI.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A resposta da kext não corresponde à ABI esperada pelo autenticador."
+          }
+        }
+      }
+    },
+    "The loaded driver does not support this operation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kext carregada não oferece esta operação."
+          }
+        }
+      }
+    },
+    "The process did not report a cause.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O processo não informou a causa."
+          }
+        }
+      }
+    },
+    "The process did not report a recognized cause. Check the authenticator diagnostics.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O processo não informou uma causa reconhecida. Consulte o diagnóstico do autenticador."
+          }
+        }
+      }
+    },
+    "The profile security policy is incompatible with this network.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A política de segurança deste perfil é incompatível com a rede."
+          }
+        }
+      }
+    },
+    "The radio did not become ready for authentication.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O rádio não ficou pronto para autenticar."
+          }
+        }
+      }
+    },
+    "The radio is busy. Wait for the current operation to finish.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O rádio está ocupado. Aguarde a operação atual terminar."
+          }
+        }
+      }
+    },
+    "The radio is unavailable. Wait for it to resume or check the diagnostics.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rádio indisponível. Aguarde a retomada ou consulte o diagnóstico."
+          }
+        }
+      }
+    },
+    "The saved credential for this profile will be removed from Keychain.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A credencial salva para esse perfil será removida do Acesso às Chaves."
+          }
+        }
+      }
+    },
+    "The saved network was not found on an available channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A rede salva não foi encontrada em um canal disponível."
+          }
+        }
+      }
+    },
+    "The scan stopped while leaving the connected channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A busca foi interrompida ao sair do canal da rede."
+          }
+        }
+      }
+    },
+    "The scan stopped while returning to the connected channel.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A busca foi interrompida ao voltar ao canal da rede."
+          }
+        }
+      }
+    },
+    "The station associated but did not process the first WPA2 message.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A associação ocorreu, mas a primeira mensagem WPA2 não foi processada."
+          }
+        }
+      }
+    },
+    "TKIP group cipher is incompatible with the required authentication.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A cifra de grupo TKIP é incompatível com a autenticação exigida pela rede."
+          }
+        }
+      }
+    },
+    "This adapter supports open networks and WPA2-Personal with AES and optional PMF.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este adaptador aceita redes abertas ou WPA2-Personal com AES e sem PMF obrigatório."
+          }
+        }
+      }
+    },
+    "This field contains control characters.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O campo contém caracteres de controle."
+          }
+        }
+      }
+    },
+    "Unknown security": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segurança não identificada"
+          }
+        }
+      }
+    },
+    "Unrecognized RSN security": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segurança RSN desconhecida"
+          }
+        }
+      }
+    },
+    "Unsupported security.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segurança não suportada."
+          }
+        }
+      }
+    },
+    "Updates are unavailable in this build.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A verificação de atualizações está indisponível nesta compilação."
+          }
+        }
+      }
+    },
+    "Wait for the previous authenticator to stop before reconnecting.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O autenticador anterior ainda está encerrando. Aguarde antes de conectar novamente."
+          }
+        }
+      }
+    },
+    "Waiting for IPv4": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando IPv4"
+          }
+        }
+      }
+    },
+    "Waiting for networks…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando redes…"
+          }
+        }
+      }
+    },
+    "Waiting for the authenticator.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando o autenticador."
+          }
+        }
+      }
+    },
+    "Wi-Fi link rates · receive/transmit": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxas do link Wi-Fi · recepção/transmissão"
+          }
+        }
+      }
+    },
+    "World profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil mundial"
+          }
+        }
+      }
+    },
+    "macOS Network Settings…": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes de Rede do macOS…"
+          }
+        }
+      }
+    },
+    "macOS refused to open the IOUserClient.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A abertura do IOUserClient foi recusada pelo macOS."
+          }
+        }
+      }
+    },
+    "wpa_supplicant initialization failed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A inicialização do wpa_supplicant falhou."
+          }
+        }
+      }
+    },
+    "%@ · Unconfirmed channel": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Canal não confirmado"
+          }
+        }
+      }
+    },
+    "Channel not confirmed. Scan again before joining.": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal não confirmado. Faça uma nova busca antes de conectar."
+          }
+        }
+      }
+    },
+    "TX timeout or transport error": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo esgotado em TX ou erro de transporte"
+          }
+        }
+      }
+    },
+    "Radio recovery recorded": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recuperação do rádio registrada"
+          }
+        }
+      }
+    },
+    "DMA inactive": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DMA inativo"
+          }
+        }
+      }
+    },
+    "Last interval · RX %llu B · TX %llu B": {
+      "extractionState": "manual",
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Último intervalo · RX %llu B · TX %llu B"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

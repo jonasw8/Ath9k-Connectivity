@@ -1,0 +1,28 @@
+{
+  "baseline": "Ath9kConnectivity-0.1.8.zip",
+  "version": "0.1.9",
+  "modified": [
+    "Ath9k Connectivity/AdvancedConnection.swift",
+    "Ath9k Connectivity/AuthenticatorOutput.swift",
+    "Ath9k Connectivity.xcodeproj/project.pbxproj",
+    "README.md",
+    "Supplicant/ath9kmac_sme.inc",
+    "Supplicant/driver_ath9kmac.c",
+    "Tools/Ath9kAuthDiagnostics.c",
+    "Tools/Ath9kAuthDiagnostics.h",
+    "scripts/collect-auth-diagnostics.sh",
+    "scripts/run-sae-peer-tests.py",
+    "tests/test_auth_diagnostics.c",
+    "tests/test_sae_peer.c",
+    "tests/test_sme_preparation.c"
+  ],
+  "added": [
+    "RELEASE_NOTES_0.1.9.md",
+    "VALIDATION_0.1.9.json",
+    "docs/changed-files-0.1.9.json",
+    "docs/sae-peer-0.1.9.json",
+    "docs/sae-retry-control-0.1.9.json",
+    "docs/sanitizers-0.1.9.json"
+  ],
+  "removed": []
+}

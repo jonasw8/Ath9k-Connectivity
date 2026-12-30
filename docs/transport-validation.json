@@ -1,0 +1,9 @@
+{
+  "app_version": "0.1.2",
+  "test": "test_control_client",
+  "result": "passed",
+  "asan": "passed",
+  "ubsan": "passed",
+  "output": "Userspace C transport: inband ABI, malformed/failed reply zeroing, BSSID validation, PBKDF2 parameters and raw PSK bounds passed",
+  "native_app_build": "pending"
+}

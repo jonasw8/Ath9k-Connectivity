@@ -1,0 +1,44 @@
+{
+  "versao": "1.0.0",
+  "build": 38,
+  "base": "0.1.36",
+  "kext": "1.0.0",
+  "data": "2026-12-30",
+  "plataforma": "Linux x86_64",
+  "arquitetura_alvo": "macOS x86_64",
+  "compilacao_xcode": false,
+  "github_actions_executado": false,
+  "publicado": false,
+  "observacoes": [
+    "A suíte portátil passou no Linux. Os testes específicos do SDK Apple ficam no job macOS.",
+    "O teste do workflow usa simulações locais para Xcode, assinatura, notarização, Sparkle e GitHub CLI. Não acessa certificados, contas ou repositórios remotos.",
+    "O script da compilação conjunta integra somente o pacote incremental."
+  ],
+  "workflow_sha256": "baa38f3101ab564ae4d867aed7de520f8c8c90009d2d24f57b35e7a778fbe0d2",
+  "testes": [
+    {
+      "teste": "sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "arquivo": "tests/validacao-1.0.0/host.log",
+      "sha256": "8e50688053e0e9381a05505258dfe6fcc3e2b29285f1b4f9e31f95e327228e02"
+    },
+    {
+      "teste": "Comparação com a kext 1.0.0 nos dois builds de app",
+      "saida": 0,
+      "arquivo": "tests/validacao-1.0.0/pair.log",
+      "sha256": "3244606663a6d6db98b4f118bae39e971bad56ace0e4c40c70a072665bc32364"
+    },
+    {
+      "teste": "Configurações do Xcode, cabeçalhos, scripts, dependências e testes de rejeição",
+      "saida": 0,
+      "arquivo": "tests/validacao-1.0.0/source.log",
+      "sha256": "87f056831cf5ac66c9680c1439fde6cf79221879a66a0774ad0796151baeada7"
+    },
+    {
+      "teste": "Verificação local da estrutura YAML e teste dos passos de shell com serviços simulados",
+      "saida": 0,
+      "arquivo": "tests/validacao-1.0.0/workflow.log",
+      "sha256": "861bdef705c756421bc6828faa843c5fa943900c39ebbed1e7904b2fe7a60d34"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "versao": "0.1.36",
+  "build": 37,
+  "base": "0.1.35",
+  "kext": "1.0.0b8",
+  "swift": false,
+  "objective_c": false,
+  "observacoes": [
+    "Testes de perfil v1 e v2, potência manual e automática, processo, instalação, atualização e reversão com serviços simulados.",
+    "A verificação em macOS com Xcode, Chaveiro do Sistema e LaunchDaemon reais está pendente."
+  ],
+  "data": "2026-12-29",
+  "host": "Linux x86_64",
+  "python": "3.12.16",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "xcode": false,
+  "macos": false,
+  "hardware_fisico": false,
+  "testes": [
+    {
+      "comando": "sh scripts/run-host-tests.sh",
+      "saida": 0,
+      "log": "validacao-0.1.36/portateis.log",
+      "sha256": "8e50688053e0e9381a05505258dfe6fcc3e2b29285f1b4f9e31f95e327228e02"
+    },
+    {
+      "comando": "sh scripts/build-pair.sh --check (na raiz da kext)",
+      "saida": 0,
+      "log": "validacao-0.1.36/par.log",
+      "sha256": "36dcbffd7ae9a3a27efbf1309288eb7362d5b9fa88c686a2744e300fb98dd16b"
+    }
+  ]
+}

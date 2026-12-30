@@ -1,0 +1,15 @@
+{
+  "Ath9k Connectivity/ConnectivityAppDelegate.swift": "96d543bfe2216853ab1bf45e75283ba11e6a1d32e8dc2f6046198af56b239231",
+  "Ath9k Connectivity/Ath9k_ConnectivityApp.swift": "9b964f028688529464ede109f73725ad6f6238ff4bbe730522136b4b4d14f0b3",
+  "Ath9k Connectivity/NetworkModel.swift": "a3be09574cc4d3ac624e3c9140a7cc9661290d179ce49fbea3945cf3bc9b8562",
+  "Ath9k Connectivity/ContentView.swift": "121ea8789beaf17ad0d6659a406541a15bf2ea107fad9c316b445ab071d41a5d",
+  "Bridge/Ath9kService.m": "b36a114e2ae47587dc347ba96f44c4acaa6aa8432ef17cf0c24a556da37830de",
+  "Bridge/Ath9kModel.h": "12517aeb56712f39db331f25c0008057408e8c3c1c9b76a26b58ef1a34314a33",
+  "Bridge/Connectivity-Bridging-Header.h": "f7c701b7cd6a5cfce467eadb81a25b95180424b7e8a8c1512fb985991da71dd7",
+  "Bridge/Ath9kModel.m": "6bffa80e9a5c8256ce76f71ab416c139a0bff01f8822541cdfb07519d3c4c135",
+  "Bridge/Ath9kService.h": "fb69ba0c895daee91e0c05383163d5a53c9b78bbfc9760cda2ef14fb5786cf18",
+  "Tools/Ath9kControlClient.h": "0189a55559d49fedb231ef40329a591f45d1b66bcef3cf3b17a9bd97a5d46b9b",
+  "Tools/Ath9kControlClient.c": "d114c4778ef8037f392ed0f9155b0dce2a2ed4e43b69508b9361ff2eca486269",
+  "Tools/ath9kctl.m": "0214867b4ed554318635cd228e40d5f9d211d74b9d29232846536a8fe7167095",
+  "Shared/Ath9kControlABI.h": "96d0095f8b3b8f4af252e71ced3b9de12c9cb7f546af60b1a03f8c4c27418954"
+}

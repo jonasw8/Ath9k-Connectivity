@@ -1,0 +1,8 @@
+{
+  "version": "0.1.8",
+  "case": "first peer Confirm response dropped; group 19 H2E",
+  "expected": "regression reproduced: no association",
+  "result": "SOFTWARE SAE PEER: h2e=1 identity_valid=1 fault=drop-confirm auths=4 commit=2 confirm=2 assocs=0 rejects=0",
+  "baseline_backend_sha256": "74d82a3dabc57fa1cedecaf5dcbea4fcaf8d27da62ad62bf40a5609ed08463fc",
+  "note": "Complete SME/backend/software peer; not a physical ZTE result"
+}

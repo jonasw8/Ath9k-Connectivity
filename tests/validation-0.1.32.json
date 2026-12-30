@@ -1,0 +1,251 @@
+{
+  "environment": "Linux x86_64, simulated PCI and DMA",
+  "app": "0.1.32",
+  "parsed_profiles": 16,
+  "authentication_tests": [
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "wrong-password",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "baseline",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "reproduced Confirm failure"
+    },
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "wrong-password",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "baseline",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "reproduced Confirm failure"
+    },
+    {
+      "case": "positive",
+      "group": 19,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 20,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "positive",
+      "group": 21,
+      "sae_pwe": 2,
+      "result": "passed"
+    },
+    {
+      "case": "drop-commit",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-confirm",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-ack-confirm",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-response",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "no-ready",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "stale-generation",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-assoc",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "pmksa-cache",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "cache-reject",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "four-way",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-hit",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-miss",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "bgscan-pacing",
+      "group": 19,
+      "sae_pwe": 0,
+      "result": "passed"
+    },
+    {
+      "case": "drop-commit",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "drop-confirm",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-ack-confirm",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-response",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "no-ready",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "stale-generation",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "drop-assoc",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "pmksa-cache",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "cache-reject",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "four-way",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-hit",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "initial-channel-miss",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "bgscan-pacing",
+      "group": 19,
+      "sae_pwe": 1,
+      "result": "passed"
+    },
+    {
+      "case": "complete upstream modules",
+      "result": "passed"
+    }
+  ],
+  "pending": [
+    "Xcode and macOS SDK builds",
+    "Swift and Objective-C host tests on macOS",
+    "real Keychain, UI and hardware",
+    "RF and throughput measurements"
+  ]
+}
